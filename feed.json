@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2027-01-01T08:31:53.226Z",
+ "generatedAt": "2027-01-01T08:49:38.197Z",
  "events": [
   {
    "id": "rec2ULIvWaOw8KZhS",
@@ -376,7 +376,7 @@
   },
   {
    "id": "recTTu7yhhXXG4jNm",
-   "name": "Zumba",
+   "name": "Zumba | Zumba",
    "kind": "Workout",
    "highlight": true,
    "categories": [
